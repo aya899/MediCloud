@@ -1,0 +1,17 @@
+-- =============================================================================
+-- Seed data: public.step_counts
+-- =============================================================================
+
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (181, '3fd66c91-abbb-4882-b442-9b5a52e58a4a', 'd4093274-78c6-4628-ac46-be32a8f0ea96', 0, '2026-06-21', '2026-06-21 20:34:34.204887+00:00');
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (130, 'b99f114f-d578-4d7e-9df8-8d85e6aa540a', '505d28da-e4ba-48c0-8d98-26a3ec630d84', 0, '2026-06-20', '2026-06-20 18:18:43.339440+00:00');
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (139, '800e4277-18dc-414b-a372-25d19e2cfc6a', '996e9d96-ccb6-4c3c-ae55-d94a6bb8db1c', 0, '2026-06-20', '2026-06-20 18:48:15.816631+00:00');
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (1, '7f9a73f1-7692-4dc4-8e2a-845d61931457', 'c140e034-458b-4ade-96ed-a567f9a6e9c4', 228, '2026-06-16', '2026-06-16 23:39:58.930380+00:00');
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (193, '67a580e5-bdc6-4ac9-a383-463137a155eb', 'd4093274-78c6-4628-ac46-be32a8f0ea96', 0, '2026-06-21', '2026-06-21 20:40:58.458652+00:00');
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (36, '7f9a73f1-7692-4dc4-8e2a-845d61931457', 'c140e034-458b-4ade-96ed-a567f9a6e9c4', 590, '2026-06-17', '2026-06-17 08:53:53.820033+00:00');
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (140, 'ecf629a1-fd1f-425e-afb1-157858e03055', '30f12566-1cf0-447f-94c0-18aff342c9f0', 0, '2026-06-21', '2026-06-21 10:49:58.158657+00:00');
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (95, 'ade996fd-b495-45b2-875a-a0dc4c220af5', '055e7938-ab84-4edf-9141-e861079b3a8a', 35, '2026-06-20', '2026-06-20 11:03:17.415737+00:00');
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (105, '4831966c-82cb-4e7b-a0cb-55438890bd1e', '055e7938-ab84-4edf-9141-e861079b3a8a', 35, '2026-06-20', '2026-06-20 11:18:35.058307+00:00');
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (151, 'af1641d4-fc6e-4c11-8fc5-9735d2db0927', '30f12566-1cf0-447f-94c0-18aff342c9f0', 12, '2026-06-21', '2026-06-21 11:57:29.026410+00:00');
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (125, '4771e3f6-852a-4198-a9ab-33a13c917b5c', '505d28da-e4ba-48c0-8d98-26a3ec630d84', 437, '2026-06-20', '2026-06-20 12:35:17.130850+00:00');
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (179, 'e66f3d7e-5c7d-4c08-b0be-c0d38f5dca00', 'd4093274-78c6-4628-ac46-be32a8f0ea96', 0, '2026-06-21', '2026-06-21 20:25:57.154927+00:00');
+INSERT INTO public.step_counts ("id", "device_id", "patient_id", "step_count", "recorded_date", "updated_at") VALUES (203, '67a580e5-bdc6-4ac9-a383-463137a155eb', 'd4093274-78c6-4628-ac46-be32a8f0ea96', 484, '2026-06-22', '2026-06-22 11:51:54.792796+00:00');

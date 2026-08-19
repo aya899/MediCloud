@@ -1,0 +1,11 @@
+-- =============================================================================
+-- Seed data: public.insurance_providers
+-- =============================================================================
+
+INSERT INTO public.insurance_providers ("id", "name", "provider_code", "contact_email", "contact_phone", "address", "is_active", "created_at") VALUES (1, 'World Health Organization (WHO)', NULL, NULL, NULL, NULL, TRUE, '2026-01-20 06:07:14.238238+00:00');
+INSERT INTO public.insurance_providers ("id", "name", "provider_code", "contact_email", "contact_phone", "address", "is_active", "created_at") VALUES (5, 'World Health Organization (WHO) - Egypt', 'WHO-EGY', 'emrgonegy@who.int', '+20222765000', 'Nasr City, Cairo, Egypt', TRUE, '2026-01-20 06:19:18.081344+00:00');
+INSERT INTO public.insurance_providers ("id", "name", "provider_code", "contact_email", "contact_phone", "address", "is_active", "created_at") VALUES (2, 'The General Authority For Health Insurance', 'GAHI-EGY', 'info@hio.gov.eg', '19999', 'Al-Galaa St, Cairo, Egypt', TRUE, '2026-01-20 06:07:14.238238+00:00');
+INSERT INTO public.insurance_providers ("id", "name", "provider_code", "contact_email", "contact_phone", "address", "is_active", "created_at") VALUES (3, 'Doctors Syndicate', 'SYND-EGY', 'info@ems.org.eg', '+20227943166', 'Dar El-Hekma, Qasr Al-Ainy St, Cairo, Egypt', TRUE, '2026-01-20 06:07:14.238238+00:00');
+INSERT INTO public.insurance_providers ("id", "name", "provider_code", "contact_email", "contact_phone", "address", "is_active", "created_at") VALUES (4, 'Ministry of Health', 'MOHP-EGY', 'mohp_eg@mohp.gov.eg', '105', 'Magles El-Shaab St, Downtown, Cairo, Egypt', TRUE, '2026-01-20 06:07:14.238238+00:00');
+INSERT INTO public.insurance_providers ("id", "name", "provider_code", "contact_email", "contact_phone", "address", "is_active", "created_at") VALUES (19, 'HealthGuard Insurance', 'INS-999', NULL, NULL, NULL, TRUE, '2026-02-04 16:38:58.323985+00:00');
+INSERT INTO public.insurance_providers ("id", "name", "provider_code", "contact_email", "contact_phone", "address", "is_active", "created_at") VALUES (23, 'General Authority for Health Insurance', 'GAHI', 'info@healthinsurance.gov.eg', '+20-2-12345678', NULL, TRUE, '2026-02-05 23:09:06.509287+00:00');

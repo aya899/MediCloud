@@ -1,0 +1,6 @@
+-- =============================================================================
+-- Constraints for: realtime.schema_migrations
+-- =============================================================================
+
+ALTER TABLE realtime.schema_migrations
+    ADD CONSTRAINT schema_migrations_pkey PRIMARY KEY (version);

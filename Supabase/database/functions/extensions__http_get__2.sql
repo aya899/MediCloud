@@ -1,0 +1,8 @@
+-- =============================================================================
+-- Function: extensions.http_get
+-- =============================================================================
+
+CREATE OR REPLACE FUNCTION extensions.http_get(uri character varying)
+ RETURNS http_response
+ LANGUAGE sql
+AS $function$ SELECT extensions.http(('GET', $1, NULL, NULL, NULL)::extensions.http_request) $function$;
